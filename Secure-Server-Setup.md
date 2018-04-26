@@ -1,11 +1,11 @@
 ## Intro
 This is a quick guide to help you understand how to setup a secure server to run any NodeJS application on, however it is tailored to [Node-Token-Authentication](https://github.com/MeepLabs/Node-Token-Authentication) since it directly relates to this project. This guide only covers system setup for Ubuntu servers running the latest Ubuntu server version. If you are concerned with security in computing you should always be up to date with system updates and patches.
 
-* Update and Upgrade
-* Adding a New User
-* Securing SSH Access
-* Setup a Firewall
-* Install and Configure NodeJS
+* [Update and Upgrade](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#update-and-upgrade)
+* [Adding a New User](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#adding-a-new-user)
+* [Securing SSH Access](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#securing-ssh-access)
+* [Setup a Firewall](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#setup-a-firewall)
+* [Install and Configure NodeJS](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#install-and-configure-nodejs)
 
 ---
 
@@ -95,7 +95,7 @@ We will need to specifically enable incoming requests on the ports our applicati
 sudo ufw allow http
 sudo ufw allow https
 ```
-Next we need to enable the SSH port that you chose in the [Securing SSH Access]() section so that you will be able to login via SSH after the firewall is enabled. Make sure you replace {port} with the port number you chose before.
+Next we need to enable the SSH port that you chose in the [Securing SSH Access](https://github.com/MeepLabs/Node-Token-Authentication/wiki/Secure-Server-Setup#securing-ssh-access) section so that you will be able to login via SSH after the firewall is enabled. Make sure you replace {port} with the port number you chose before.
 ```
 sudo ufw allow {port}
 ```
