@@ -1,3 +1,5 @@
+## Note: This guide is **in progress**
+
 ## Intro
 This is a quick guide to help you understand how to setup a secure server to run any NodeJS application on, however it is tailored to [Node-Token-Authentication](https://github.com/MeepLabs/Node-Token-Authentication) since it directly relates to this project. This guide only covers system setup for Ubuntu servers running the latest Ubuntu server version. If you are concerned with security in computing you should always be up to date with system updates and patches.
 
